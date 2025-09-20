@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Registro + Editor de Imagen</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="registro-container" class="container">
+    <h2>eres tan hermosa como lo que veras luego de registrarte</h2>
+    <form id="registro-form">
+      <input type="text" id="nombre" placeholder="Nombre" required>
+      <input type="email" id="correo" placeholder="Correo" required>
+      <input type="number" id="edad" placeholder="Edad" required>
+      <input type="text" id="color" placeholder="Color favorito" required>
+      <textarea id="comentario" placeholder="Comentario"></textarea>
+      <button type="submit">Registrarse</button>
+    </form>
+  </div>
+
+  <div id="editor-container" class="container hidden">
+    <h2>Editor de Imagen</h2>
+    <div class="editor">
+      <img id="imagen" src="" alt="Imagen por defecto">
+    </div>
+    <div class="controles">
+      <label>Brillo</label>
+      <input type="range" id="brillo" min="50" max="150" value="100">
+
+      <label>Contraste</label>
+      <input type="range" id="contraste" min="50" max="150" value="100">
+
+      <label>Saturación</label>
+      <input type="range" id="saturacion" min="50" max="150" value="100">
+
+      <label>Rotación</label>
+      <input type="range" id="rotacion" min="0" max="360" value="0">
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
